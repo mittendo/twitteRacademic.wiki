@@ -36,6 +36,9 @@ Some sample code has been taken from twitter development team (https://github.co
 We welcome pull requests that add meaningful additions to this code.
 
 
+## Issue reporting
+
+Report any issues and problems to https://github.com/mittendo/twitteRacademic/issues
 
 
 ## License
