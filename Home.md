@@ -1,17 +1,17 @@
 # Welcome to the twitteRacademic wiki!
 
-# Package *twitterAcademic*
+# Package *twitteRacademic*
 
-The package *twitterAcademic* is intended for academics who have an academic account on *Twitter*.
+The package *twitteRacademic* is intended for academics who have an academic account on *Twitter*.
 This package enables the integration of the Academic Research product track of Twitter, which provides free access to the full archive search and other v2 endpoints. It provides a feature for circumstantial use of the *full-archive search* call, which is used to access the historical API. For suggestions, questions, ideas, improvements or reporting bugs, please contact the authors of the package. 
 
-More information on *twitterAcademic* is available on the project homepage.        
+More information on *twitteRacademic* is available on the project homepage.        
 
 
 
 #  Installation
 
-To be able to use the package in principle, some requirements are to be fulfilled, which are only mentioned here. For an implementation of these please visit the homepages of the infrastructure used here.  What you need to have basically set up to use the *twitterAcademics* package:   
+To be able to use the package in principle, some requirements are to be fulfilled, which are only mentioned here. For an implementation of these please visit the homepages of the infrastructure used here.  What you need to have basically set up to use the *twitteRacademics* package:   
 
 1. It is necessary that you register as a developer at *Twitter Developer* [here].
 2. You also need to submit your research project to *Twitter* and get approved for use by proving your institutional affiliation [here].
